@@ -1,0 +1,9 @@
+[package]
+name = "appimage-integrate"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+backhand = "0.25.5"
+elf = "0.8.0"
