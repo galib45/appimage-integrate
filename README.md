@@ -29,6 +29,14 @@ It reads the AppImage's SquashFS payload, finds the bundled `.desktop` file, rew
 - Rust toolchain (edition 2024) to build from source.
 - `update-desktop-database` (optional): run best-effort to refresh the desktop database after install or removal.
 
+## Install
+
+```sh
+cargo install appimage-integrate
+```
+
+This installs the `appimage-integrate` binary into `~/.cargo/bin` (make sure that directory is on your `PATH`).
+
 ## Build
 
 ```sh
@@ -156,4 +164,4 @@ This project was written with AI assistance.
 - **Model:** DeepSeek V4.1 Flash 1214 Free (provider: opencode)
 - **Tool:** OpenCode
 
-AI-generated source files include a disclaimer header at the top. The code was reviewed and tested during development, but no warranty is provided; review and test before relying on it. No license file is currently included in this repository.
+AI-generated source files include a disclaimer header at the top. The code was reviewed and tested during development, but no warranty is provided; review and test before relying on it. This project is released under the Unlicense; see `LICENSE`.
