@@ -2,9 +2,11 @@
 name = "appimage-integrate"
 version = "0.1.0"
 edition = "2024"
+description = "Integrate AppImage v2 applications into the desktop menu"
+license = "Unlicense"
+repository = "https://github.com/galib45/appimage-integrate"
 
 [dependencies]
 anyhow = "1.0.105"
 backhand = "0.25.5"
 elf = "0.8.0"
-freedesktop-desktop-entry = "0.8.4"
